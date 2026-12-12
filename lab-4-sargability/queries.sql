@@ -113,3 +113,10 @@ BEGIN
 		@Location = @Location;
 END;
 GO
+
+-- clean up
+DROP INDEX IF EXISTS IX_Users_CreationDate ON dbo.Users;
+DROP INDEX IF EXISTS IX_Users_DisplayName ON dbo.Users;
+DROP INDEX IF EXISTS IX_Users_Reputation ON dbo.Users;
+DROP TABLE IF EXISTS dbo.Accounts;
+
